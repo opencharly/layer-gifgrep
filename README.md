@@ -42,7 +42,7 @@ gifgrep search "cats"    # search and download
 
 - `charly.yml` — the `gifgrep:` candy entity: the `require:` dep, the `env:` /
   `path_append:` block, the `go install` step, and the `check:` steps.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
